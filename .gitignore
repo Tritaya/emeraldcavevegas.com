@@ -4,3 +4,6 @@ _*.py
 .netlify
 # raw ChatGPT generations (delivered webp lives in img/)
 img/raw/
+
+# Netlify publish dir, built by make_public.sh
+_public/

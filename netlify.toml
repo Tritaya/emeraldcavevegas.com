@@ -1,3 +1,5 @@
 [build]
-  command   = ""
-  publish   = "."
+  # Publish ONLY public files: make_public.sh copies pages, CSS/JS, images, sitemap, robots,
+  # redirect rules and the IndexNow key into _public/. Notes, scripts and analysis JSON are never served.
+  command = "sh make_public.sh"
+  publish = "_public"
